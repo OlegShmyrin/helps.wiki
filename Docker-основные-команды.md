@@ -18,3 +18,8 @@
 * echo "New Version v2" >> /var/www/html/index.html	Изменить файл в контейнере
 * exit	Выйти из контейнера
 * docker commit 5267e21d140  newimage_v2:latest	Создать Image с именем newimage_v2:latest из контейнера с ID 5267e21d140
+* docker ps -aq    Показать ID всеx КОНТЕЙНЕРОВ
+* docker rm $(docker ps -aq)      удалить все Конетйнеры
+* docker images -aq  Показать ID всеx ОБРАЗОВ (images)
+* **docker rmi $(docker images -aq)**    Удалить все ОБРАЗЫ
+
